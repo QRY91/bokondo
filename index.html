@@ -4,6 +4,12 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Glenn Bokondo</title>
+        <meta name="description" content="Glenn Bokondo, software developer. Freelance automation, integrations and AI agents with BTTMLINE." />
+        <meta property="og:type" content="profile" />
+        <meta property="og:title" content="Glenn Bokondo" />
+        <meta property="og:description" content="Software developer. Freelance automation, integrations and AI agents with BTTMLINE." />
+        <meta property="og:url" content="https://bokondo.net/" />
+        <meta name="twitter:card" content="summary" />
         <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
         <link rel="icon" href="/favicon.ico" type="image/x-icon" />
         <style>
@@ -48,6 +54,11 @@
                 padding: 30px;
                 border: 1px solid #4f4f4f;
                 border-radius: 3px;
+            }
+
+            .role {
+                margin-top: 10px;
+                color: #dcdccc;
             }
 
             h2 {
@@ -151,45 +162,62 @@
         <div class="container">
             <header>
                 <h1>Glenn Bokondo</h1>
+                <p class="role">Software developer &middot; Freelance with <a href="https://bttmline.be">BTTMLINE</a></p>
             </header>
 
             <section class="section">
-                <h2>The Professional Journey</h2>
+                <h2>Background</h2>
                 <p>
-                    Psychology studies, game design, callcenter work, bootcamp, startup burnout, back to school at 33. Not the typical CS path. But I've learned that caring about the craft—really caring about building things that work—matters more than the route you took to get here.
+                    Psychology studies, game design, call centre work, a C# bootcamp, startup burnout, back to school at 33. Not the usual route into software. It left me caring a lot about whether things still work after they ship.
                 </p>
 
                 <div class="journey-phase">
-                    <h3>Phase 1: Thrown In Deep (2020)</h3>
+                    <h3>2020 &middot; Thrown in deep</h3>
                     <p>
-                        Months out of a C# bootcamp, I was working on enterprise logistics for Maersk. API integrations with German customs systems, client relationships, project management—scope that usually requires a team. Learned fast because I had to.
+                        A few months out of bootcamp, I was working on enterprise logistics for Maersk. API integrations with German customs systems, client relationships, project management. Scope that usually takes a team. I learned fast because I had to.
                     </p>
                 </div>
 
                 <div class="journey-phase">
-                    <h3>Phase 2: Learning Through Friction (2021-2022)</h3>
+                    <h3>2021&ndash;2022 &middot; Learning through friction</h3>
                     <p>
-                        Worked in environments where thoroughness was discouraged but quality was still expected. The classic double-bind. Instead of just moving on, I documented what worked and what didn't—patterns that now inform how I build things.
+                        Environments where thoroughness was discouraged and quality was still expected. I kept notes on what worked and what didn't. Those notes still shape how I build.
                     </p>
                 </div>
 
                 <div class="journey-phase">
-                    <h3>Phase 3: Breadth and Depth (2023-2024)</h3>
+                    <h3>2023&ndash;2024 &middot; Breadth</h3>
                     <p>
-                        Explored widely: cybersecurity fundamentals, game design, hardware configuration, Go, Rust, Python. Built real projects in each area. The goal was understanding how different domains think about problems—patterns that transfer across fields.
+                        Cybersecurity fundamentals, game design, hardware, Go, Rust, Python. A project in each, mostly to see how different fields approach the same kinds of problems.
                     </p>
                 </div>
 
                 <div class="journey-phase">
-                    <h3>Phase 4: Back to School (2024-2025)</h3>
+                    <h3>2024&ndash;2025 &middot; Back to school</h3>
                     <p>
-                        Built Panopticron during my BornDigital internship—a monitoring dashboard now running in production. Presented it as my graduate program capstone. Formalized what I'd already been doing in the field.
+                        Graduate program with an internship at BornDigital. Built Panopticron there, a monitoring dashboard that went into production use, and presented it as my capstone.
+                    </p>
+                </div>
+
+                <div class="journey-phase">
+                    <h3>Now &middot; Freelance with BTTMLINE</h3>
+                    <p>
+                        Automation, integrations and AI agents for Belgian SMEs. Mostly NestJS, TypeORM and PostgreSQL behind Nuxt frontends.
+                    </p>
+                    <ul>
+                        <li>Browser automation that files regulatory transport declarations on government portals, two-factor login included.</li>
+                        <li>A quotation tool that ties Exact Online to supplier price-list imports.</li>
+                        <li>An AI order agent that reads customer email, extracts the order and drafts it in Zoho, with fulfilment through the logistics provider next.</li>
+                        <li>A KPI dashboard built on payroll and performance exports for a multi-branch service company.</li>
+                    </ul>
+                    <p>
+                        Also code reviews, internal agent tooling, and recorded demos for BTTMLINE's AI automation webinars.
                     </p>
                 </div>
             </section>
 
             <section class="section">
-                <h2>Project Portfolio</h2>
+                <h2>Projects</h2>
 
                 <div class="project">
                     <div class="project-title">Panopticron</div>
@@ -197,65 +225,74 @@
                         <a href="https://panopticron.vercel.app">panopticron.vercel.app</a>
                     </p>
                     <p>
-                        Monitoring dashboard that aggregates project health data from multiple sources into one view. Built during my BornDigital internship, now running in production. Worker-based sync, custom visualization components, real-time updates.
+                        Monitoring dashboard that pulls deployment and CI status from Vercel and GitHub into one view. Built during my BornDigital internship and used in production. Background workers sync the data on a schedule; a cached layer keeps the dashboard fast and the external APIs unbothered.
                     </p>
                 </div>
 
                 <div class="project">
                     <div class="project-title">Quantum Dice</div>
                     <p>
-                        A game that teaches quantum mechanics through play. The dice behave according to actual quantum rules—superposition, entanglement, measurement collapse. Complex concepts become intuitive when you can interact with them.
+                        <a href="https://qry.zone/fun/quantum-dice/">qry.zone/fun/quantum-dice</a>
+                    </p>
+                    <p>
+                        A browser roguelike that uses quantum mechanics as its rules. Glyphs sit in superposition until you observe them, entangled pairs score together, and every observation collapses a state.
                     </p>
                 </div>
 
                 <div class="project">
-                    <div class="project-title">QRY Tools</div>
+                    <div class="project-title">Local-first tools</div>
                     <p>
-                        Local-first developer utilities I built to solve my own problems. <a href="https://github.com/QRY91/uroboro">Uroboro</a> preserves context between coding sessions. Everything runs locally, no cloud dependencies, no data leaving your machine.
+                        Developer utilities I built to solve my own problems. <a href="https://github.com/QRY91/uroboro">Uroboro</a> keeps context between coding sessions. Everything runs locally: no cloud dependencies, no data leaving your machine.
                     </p>
                 </div>
             </section>
 
             <section class="section">
-                <h2>Technical Background</h2>
+                <h2>Skills</h2>
                 <p>
-                    <strong>Languages:</strong> JavaScript/TypeScript, Python, Go, C. Some Rust exploration.
+                    <strong>Languages:</strong> TypeScript/JavaScript, Python, Go, C. Some Rust.
                 </p>
                 <p>
-                    <strong>Web:</strong> React, Next.js, Vercel, Supabase. Comfortable with the modern stack.
+                    <strong>Backend:</strong> NestJS, TypeORM, PostgreSQL, REST and webhook integrations (Exact Online, Zoho).
                 </p>
                 <p>
-                    <strong>Other:</strong> Security fundamentals (coursework + practical labs), system design, local-first architecture.
+                    <strong>Frontend:</strong> Nuxt/Vue, React, Next.js.
                 </p>
                 <p>
-                    I document as I build—not for its own sake, but because writing things down forces clearer thinking. The notes become useful later when I need to explain decisions or onboard someone else.
+                    <strong>Automation and AI:</strong> Playwright, LangGraph, LLM agents and evals.
+                </p>
+                <p>
+                    <strong>Hosting:</strong> Vercel, Supabase, VPS.
+                </p>
+                <p>
+                    <strong>Other:</strong> Security fundamentals (coursework and practical labs), system design, local-first architecture.
                 </p>
             </section>
 
             <section class="section">
-                <h2>Why Engineering</h2>
+                <h2>How I work</h2>
                 <p>
-                    I care about the craft. Not just shipping features, but understanding why things work, building things that last, and leaving codebases better than I found them.
+                    I want to understand why things work, build things that last, and leave codebases better than I found them.
                 </p>
                 <p>
-                    The non-traditional path taught me something: difficult experiences sharpen your thinking if you let them. Every frustrating system I've worked with became a lesson in what not to build. That perspective is hard to get from a smooth career trajectory.
+                    I document as I build. Writing things down forces clearer thinking, and the notes pay off later when I need to explain a decision or bring someone else up to speed.
                 </p>
                 <p>
-                    I'm looking for work where careful thinking is valued, where there's room to dig into problems properly, and where the goal is building things that actually work well—not just things that ship.
+                    Every frustrating system I've worked in became a lesson in what not to build. I wrote those lessons down. I do my best work where careful thinking is valued and there's room to dig into a problem properly.
                 </p>
             </section>
 
             <footer>
                 <p>
-                    Professional Contact:
+                    Contact:
                     <a href="mailto:glenn@bokondo.net">glenn@bokondo.net</a>
                 </p>
                 <p>
-                    Portfolio: <a href="https://qry.zone">qry.zone</a>
-                    <span class="separator">|</span> LinkedIn:
-                    <a href="https://linkedin.com/in/glenn-bokondo-98957b196/"
-                        >Glenn Bokondo</a
-                    >
+                    <a href="https://qry.zone">qry.zone</a>
+                    <span class="separator">|</span>
+                    <a href="https://github.com/QRY91">GitHub</a>
+                    <span class="separator">|</span>
+                    <a href="https://linkedin.com/in/glenn-bokondo-98957b196/">LinkedIn</a>
                 </p>
             </footer>
         </div>
